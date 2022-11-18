@@ -126,6 +126,10 @@ map :E :e
 " mode any more as the lsp does the same job.
 let g:pymode_python = 'python3'
 
+" Tell shell syntax highlighting that things like $() are OK.  Probably has
+" other impacts.
+let g:is_posix = 1
+
 setlocal ruler
 setlocal hlsearch
 set number
