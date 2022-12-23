@@ -109,6 +109,9 @@ set softtabstop=2
 autocmd FileType python setlocal shiftwidth=4
 autocmd FileType python setlocal tabstop=4
 
+autocmd FileType sql setlocal shiftwidth=4
+autocmd FileType sql setlocal tabstop=4
+
 " Show tabs as >>, because otherwise I mess up people's indenting.  Listchars
 " is specified because otherwise it shows eol as well.  Trail is for trailing
 " spaces.
