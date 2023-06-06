@@ -62,6 +62,9 @@ Plug 'Vimjas/vim-python-pep8-indent'
 " Terraform indent.
 Plug 'hashivim/vim-terraform'
 
+" The new hotness.  Needs :copilot setup to run.
+Plug 'github/copilot.vim'
+
 call plug#end()
 
 " Don't care about legacy vim.
