@@ -108,6 +108,7 @@ set softtabstop=2
 
 autocmd FileType python setlocal shiftwidth=4
 autocmd FileType python setlocal tabstop=4
+autocmd FileType python setlocal textwidth=80
 
 autocmd FileType sql setlocal shiftwidth=4
 autocmd FileType sql setlocal tabstop=4
