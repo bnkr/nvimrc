@@ -7,6 +7,10 @@
 --
 -- Not to mention nvim >= 0.7.
 --
+-- OR (probably better) you can use rustup as below, with::
+--
+--   rustup component add rust-analyzer
+--
 -- See:
 --
 -- * https://vimawesome.com/plugin/rust-tools-nvim
@@ -29,6 +33,8 @@ local opts = {
   -- https://github.com/rust-analyzer/rust-analyzer/blob/master/docs/user/generated_config.adoc
   -- https://rust-analyzer.github.io/manual.html#features
   server = {
+    -- This can be removed if rust-analuyer is on PATH.
+    cmd = {'rustup', 'run', 'stable', 'rust-analyzer'},
     settings = {
       ["rust-analyzer"] = {
         assist = {
