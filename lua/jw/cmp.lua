@@ -58,9 +58,9 @@ cmp.setup({
     -- You can abort without exiting insert move.
     ['<C-e>'] = cmp.mapping.abort(),
     -- Accept currently selected item. Set `select` to `false` to only confirm
-    -- explicitly selected items.  Arrow keys are selecting the option,
-    -- presumably as part of the preset.
-    ['<CR>'] = cmp.mapping.confirm({ select = true }),
+    -- explicitly selected items.  Otherwise the <CR> will always be swallowed
+    -- when you're writing normally.
+    ['<CR>'] = cmp.mapping.confirm({ select = false }),
   }),
 
   -- See https://github.com/neovim/nvim-lspconfig/wiki/Snippets for ideas an
