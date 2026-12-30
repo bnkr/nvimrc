@@ -83,3 +83,13 @@ cmp.setup({
     -- { name = "cmp_tabnine" },
   },
 })
+
+-- Bodge to remove an irritating message I can't get rid of.  Proper solution
+-- is use nvim 0.11 or pin lspconfig to an older version.
+local orig_notify = vim.notify
+vim.notify = function(msg, level, opts)
+  if type(msg) == "string" and msg:find("nvim%-lspconfig support for Nvim 0%.10 or older is deprecated", 1) then
+    return
+  end
+  return orig_notify(msg, level, opts)
+end

@@ -10,8 +10,9 @@ call plug#begin(stdpath('data') . '/plugged')
 """ Utilities.
 """
 
-" Defaults for to language servers.
-Plug 'neovim/nvim-lspconfig'
+" Defaults for to language servers.  Pins becuase it's obsolete on nvim 0.10+
+" and requires we use some different stuff entirely.
+Plug 'neovim/nvim-lspconfig', { 'branch': 'v2.5.0' }
 " :Commentary function.  Comments and uncomments code.
 Plug 'tpope/vim-commentary'
 
